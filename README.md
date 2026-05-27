@@ -23,6 +23,7 @@ In Xcode:
    - `SUPABASE_URL`
    - `SUPABASE_ANON_KEY`
 3. Ensure `Secrets.plist` is part of your app target in Xcode.
+4. `AppConfig` reads from `Secrets.plist` first, then falls back to target Info keys if needed.
 
 `Secrets.plist` is gitignored.
 
